@@ -1,7 +1,8 @@
 ㅤㅤㅤㅤㅤ✜ㅤ  ๋ㅤ rubi ㅤ．ㅤ𓏵
 ㅤ
-![1000021312](https://github.com/user-attachments/assets/ad48c9a3-dbf4-44e8-8721-ea93d1355db9)
-ac miyuki_kii
+![1000021610](https://github.com/user-attachments/assets/639ea9e1-2dbc-4404-8e31-66c9bbc181ce)
+ac ranersha1
+
 
 hi ! im rubi and im a minor ,  DNI IF 20+ UNLESS I KNOW YOU ALREADY thankie!!
 
