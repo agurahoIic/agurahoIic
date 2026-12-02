@@ -1,7 +1,7 @@
 ㅤㅤㅤㅤㅤ✜ㅤ  ๋ㅤ rubi ㅤ．ㅤ𓏵
 ㅤ
-<img width="735" height="490" alt="1000025527" src="https://github.com/user-attachments/assets/069c319c-6e70-4d85-b88f-fb2178fdd12e" />
-ac lizi_cai
+<img width="1233" height="736" alt="1000029269" src="https://github.com/user-attachments/assets/4ae01f36-d867-4986-b7ad-1df5ed17793f" />
+ac: MULIHAOHAO
 
 
 READ MY PRONOUNS.CC FOR MORE INFO
